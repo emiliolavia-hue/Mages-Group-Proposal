@@ -1,0 +1,1299 @@
+
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Mages Group: A robust, future-proof platform | BigChange</title>
+<meta name="description" content="A tailored proposal for Mages Group. Retire the dying EMiR server and connect field, workshop and back office on one cloud platform.">
+<meta name="author" content="Emilio Lavia, BigChange">
+<meta property="og:title" content="Mages Group & BigChange: One operation, one platform.">
+<meta property="og:description" content="Heavy-industry breakdowns, workshop overhauls, multi-disciplinary crews, LOLER-rated assets, Sage 50 — on one cloud platform.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://i.postimg.cc/9QYhwmgK/Big-Change-Logo1.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,400;8..144,500;8..144,700;8..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- Material Symbols for the Interactive Explorer & AI Banner -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+
+<style>
+/* ----------------------------------------------------------------
+   Brand tokens — BigChange brand guidelines (19 Aug 2025)
+   ---------------------------------------------------------------- */
+:root {
+  --bc-energy-blue: #0072CE;
+  --bc-energy-blue-dark: #005bb5;
+  --bc-navy: #0A2240;
+  --bc-navy-soft: #142b4d;
+  --bc-green: #28E289;
+  --bc-orange: #FF6B00;
+  --bc-light-grey: #F4F4F4;
+  --bc-charcoal: #282922;
+  --bc-white: #FFFFFF;
+  --bc-rule: #e5e7eb;
+
+  --font-heading: "Roboto Flex", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Inter", "Helvetica Neue", Arial, sans-serif;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+
+  --shadow-sm: 0 1px 2px rgba(10, 34, 64, 0.06), 0 1px 3px rgba(10, 34, 64, 0.04);
+  --shadow-md: 0 4px 10px -2px rgba(10, 34, 64, 0.08), 0 2px 4px -2px rgba(10, 34, 64, 0.05);
+  --shadow-lg: 0 18px 38px -12px rgba(10, 34, 64, 0.22), 0 6px 12px -6px rgba(10, 34, 64, 0.10);
+
+  --container: 1180px;
+
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+/* ----------------------------------------------------------------
+   Reset & base
+   ---------------------------------------------------------------- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--bc-charcoal);
+  background: var(--bc-white);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+img { max-width: 100%; display: block; }
+a { color: var(--bc-energy-blue); text-decoration: none; transition: color .2s var(--ease); }
+a:hover { color: var(--bc-energy-blue-dark); }
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  color: var(--bc-navy);
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  font-weight: 700;
+}
+h1 { font-size: clamp(2.1rem, 4.4vw, 3.4rem); font-weight: 800; letter-spacing: -0.025em; }
+h2 { font-size: clamp(1.7rem, 3.2vw, 2.4rem); }
+h3 { font-size: 1.25rem; }
+h4 { font-size: 1.05rem; font-weight: 600; }
+
+p { margin: 0; }
+
+/* Global Material Symbols base (used by AI banner + feature explorer) */
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: var(--bc-energy-blue); color: var(--bc-white); }
+
+/* ----------------------------------------------------------------
+   Layout primitives
+   ---------------------------------------------------------------- */
+.container { max-width: var(--container); margin: 0 auto; padding: 0 28px; }
+section { padding: clamp(64px, 9vw, 110px) 0; }
+.section-bg-light { background: var(--bc-light-grey); }
+.section-bg-navy { background: var(--bc-navy); color: var(--bc-white); }
+.section-bg-navy h2,
+.section-bg-navy h3,
+.section-bg-navy h4 { color: var(--bc-white); }
+
+.eyebrow {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--bc-energy-blue);
+  margin-bottom: 14px;
+}
+.section-bg-navy .eyebrow { color: var(--bc-green); }
+
+.lede {
+  font-size: 1.15rem;
+  color: #4b5563;
+  max-width: 720px;
+  line-height: 1.6;
+}
+.section-bg-navy .lede { color: rgba(255,255,255,0.78); }
+
+.section-head { max-width: 760px; margin-bottom: 56px; }
+.section-head h2 { margin-bottom: 14px; }
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 0.98rem;
+  padding: 14px 24px;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all .25s var(--ease);
+  text-decoration: none;
+  letter-spacing: -0.005em;
+}
+.btn-primary {
+  background: var(--bc-energy-blue);
+  color: var(--bc-white);
+  box-shadow: 0 4px 14px -4px rgba(0, 114, 206, 0.45);
+}
+.btn-primary:hover { background: var(--bc-energy-blue-dark); color: var(--bc-white); transform: translateY(-1px); }
+.btn-green {
+  background: var(--bc-green);
+  color: var(--bc-navy);
+}
+.btn-green:hover { background: #1fc878; color: var(--bc-navy); transform: translateY(-1px); }
+.btn-ghost {
+  background: transparent;
+  color: var(--bc-white);
+  border-color: rgba(255,255,255,0.35);
+}
+.btn-ghost:hover { background: var(--bc-white); color: var(--bc-navy); }
+
+.btn .arrow { transition: transform .25s var(--ease); }
+.btn:hover .arrow { transform: translateX(3px); }
+
+/* ----------------------------------------------------------------
+   Hero
+   ---------------------------------------------------------------- */
+#hero {
+  background:
+    radial-gradient(1000px 600px at 100% 0%, rgba(0, 114, 206, 0.18), transparent 60%),
+    radial-gradient(800px 500px at 0% 100%, rgba(40, 226, 137, 0.08), transparent 60%),
+    var(--bc-navy);
+  color: var(--bc-white);
+  padding: clamp(64px, 8vw, 100px) 0 clamp(64px, 8vw, 100px);
+  position: relative;
+  overflow: hidden;
+}
+#hero h1, #hero p { color: var(--bc-white); }
+.hero-logos {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-bottom: 44px;
+  flex-wrap: wrap;
+}
+.hero-logos img { height: 44px; }
+.hero-logos .mages-logo {
+  height: 50px;
+  background: #fff;
+  border-radius: 6px;
+  padding: 4px 8px;
+}
+.hero-logos .divider {
+  width: 1px;
+  height: 32px;
+  background: rgba(255,255,255,0.25);
+}
+.hero-tagline {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 14px;
+  background: rgba(40, 226, 137, 0.12);
+  border: 1px solid rgba(40, 226, 137, 0.3);
+  border-radius: 100px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--bc-green);
+  margin-bottom: 28px;
+}
+.hero-tagline .dot {
+  width: 7px; height: 7px; border-radius: 50%;
+  background: var(--bc-green);
+  box-shadow: 0 0 0 4px rgba(40, 226, 137, 0.18);
+}
+#hero h1 {
+  max-width: 920px;
+  margin-bottom: 28px;
+}
+#hero h1 .highlight {
+  color: var(--bc-green);
+}
+#hero .hero-subhead {
+  font-size: clamp(1.05rem, 1.6vw, 1.2rem);
+  max-width: 760px;
+  color: rgba(255,255,255,0.82);
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+.hero-cta {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 56px;
+}
+
+.video-frame {
+  max-width: 880px;
+  margin: 0 auto;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 30px 60px -20px rgba(0,0,0,0.6), 0 0 0 1px rgba(255,255,255,0.06);
+  background: #000;
+}
+.video-frame .ratio {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+}
+.video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.video-caption {
+  text-align: center;
+  font-size: 0.88rem;
+  color: rgba(255,255,255,0.55);
+  margin-top: 18px;
+  letter-spacing: 0.04em;
+}
+
+/* ----------------------------------------------------------------
+   Current vs Future (not used in this layout but kept for parity)
+   ---------------------------------------------------------------- */
+.split-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  position: relative;
+}
+.split-grid::before {
+  content: "";
+  position: absolute;
+  left: 50%; top: 12%; bottom: 12%;
+  width: 1px;
+  background: var(--bc-rule);
+  transform: translateX(-0.5px);
+}
+.state-card {
+  padding: 36px 32px;
+  border-radius: var(--radius-md);
+  background: var(--bc-white);
+  border: 1px solid var(--bc-rule);
+  position: relative;
+}
+
+/* ----------------------------------------------------------------
+   Pain → Solution → Outcome blocks
+   ---------------------------------------------------------------- */
+.psoblock {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 36px;
+  padding: 44px 0;
+  border-top: 1px solid var(--bc-rule);
+  align-items: start;
+}
+.psoblock:last-child { border-bottom: 1px solid var(--bc-rule); }
+.psoblock .num {
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  color: var(--bc-energy-blue);
+  font-feature-settings: "tnum";
+}
+.psoblock-body h3 {
+  font-size: 1.45rem;
+  margin-bottom: 16px;
+  color: var(--bc-navy);
+  max-width: 720px;
+}
+.psoblock-body p {
+  font-size: 1.02rem;
+  line-height: 1.65;
+  max-width: 760px;
+  margin-bottom: 14px;
+  color: #3f4252;
+}
+.psoblock-body p:last-child { margin-bottom: 0; }
+.outcome {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(40, 226, 137, 0.12);
+  border-left: 3px solid var(--bc-green);
+  padding: 12px 18px;
+  border-radius: 0 6px 6px 0;
+  margin-top: 10px;
+  font-weight: 600;
+  color: var(--bc-navy);
+  font-size: 0.97rem;
+}
+
+/* Inline pull-quote (social proof embedded next to a pain point) */
+.inline-quote {
+  margin-top: 24px;
+  padding: 28px 32px;
+  background: var(--bc-light-grey);
+  border-left: 4px solid var(--bc-energy-blue);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  max-width: 760px;
+}
+.inline-quote .quote-text {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--bc-navy);
+  margin-bottom: 14px;
+  letter-spacing: -0.01em;
+}
+.inline-quote .quote-meta {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.inline-quote .quote-meta .who {
+  font-size: 0.92rem;
+  color: #4b5563;
+}
+.inline-quote .quote-meta .who strong { color: var(--bc-navy); }
+.inline-quote .stat-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--bc-navy);
+  color: var(--bc-white);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 6px 12px;
+  border-radius: 100px;
+}
+
+/* ----------------------------------------------------------------
+   Platform Features — header row + AI banner
+   ---------------------------------------------------------------- */
+#platform-features {
+  background-color: #eef2f6;
+  border-top: 1px solid var(--bc-rule);
+  border-bottom: 1px solid var(--bc-rule);
+  padding-top: 80px;
+  padding-bottom: 90px;
+}
+.hub-header-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  margin-bottom: 48px;
+}
+.hub-header-row .section-head { margin-bottom: 0; }
+.ai-banner {
+  background: linear-gradient(135deg, var(--bc-navy) 0%, #142b4d 100%);
+  color: white;
+  padding: 24px 32px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  box-shadow: var(--shadow-lg);
+}
+.ai-banner .ai-icon {
+  width: 56px;
+  height: 56px;
+  background: rgba(40, 226, 137, 0.15);
+  color: var(--bc-green);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 1px solid rgba(40, 226, 137, 0.3);
+}
+.ai-banner .ai-icon .material-symbols-outlined { font-size: 32px; }
+
+/* ----------------------------------------------------------------
+   Platform Features — interactive grid explorer (replaces radial hub)
+   ---------------------------------------------------------------- */
+.platform-explorer {
+  display: grid;
+  grid-template-columns: 0.82fr 1.18fr;
+  gap: 28px;
+  align-items: start;
+}
+.explorer-detail {
+  background: var(--bc-white);
+  border: 1px solid var(--bc-rule);
+  border-radius: var(--radius-md);
+  padding: 44px 40px;
+  box-shadow: var(--shadow-sm);
+  min-height: 360px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: sticky;
+  top: 24px;
+}
+#feature-display-content { transition: opacity .25s ease; }
+#feature-display-content .detail-icon {
+  width: 62px; height: 62px;
+  border-radius: 14px;
+  background: rgba(0, 114, 206, 0.1);
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 20px;
+}
+#feature-display-content .detail-icon .material-symbols-outlined {
+  font-size: 34px; color: var(--bc-energy-blue);
+}
+#feature-display-content h3 { font-size: 1.5rem; margin-bottom: 12px; }
+#feature-display-content p { font-size: 1.02rem; color: #3f4252; line-height: 1.6; }
+
+.explorer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.feature-tile {
+  font-family: var(--font-body);
+  background: var(--bc-white);
+  border: 1px solid var(--bc-rule);
+  border-radius: var(--radius-md);
+  padding: 20px 14px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform .2s var(--ease), box-shadow .2s var(--ease), border-color .2s var(--ease), background .2s var(--ease);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+}
+.feature-tile .material-symbols-outlined { font-size: 28px; color: var(--bc-energy-blue); transition: color .2s var(--ease); }
+.feature-tile .tile-name { font-size: 0.82rem; font-weight: 600; color: var(--bc-navy); line-height: 1.25; transition: color .2s var(--ease); }
+.feature-tile:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--bc-energy-blue);
+}
+.feature-tile.active {
+  background: var(--bc-navy);
+  border-color: var(--bc-navy);
+}
+.feature-tile.active .material-symbols-outlined { color: var(--bc-green); }
+.feature-tile.active .tile-name { color: var(--bc-white); }
+
+/* ----------------------------------------------------------------
+   Case studies
+   ---------------------------------------------------------------- */
+.case-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.case-card {
+  background: var(--bc-white);
+  border: 1px solid var(--bc-rule);
+  border-radius: var(--radius-md);
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  transition: transform .3s var(--ease), box-shadow .3s var(--ease), border-color .3s var(--ease);
+}
+.case-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(0, 114, 206, 0.2);
+}
+.case-card .logo-wrap {
+  height: 48px;
+  margin-bottom: 22px;
+  display: flex;
+  align-items: center;
+}
+.case-card .case-logo {
+  max-height: 44px;
+  max-width: 170px;
+  object-fit: contain;
+}
+.case-card .logo-fallback {
+  display: none;
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.25rem;
+  color: var(--bc-navy);
+  letter-spacing: -0.02em;
+}
+.case-card .sector {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #6b7280;
+  margin-bottom: 10px;
+}
+.case-card .big-stat {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  color: var(--bc-navy);
+  margin-bottom: 18px;
+}
+.case-card .big-stat .accent { color: var(--bc-energy-blue); }
+.case-card p {
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: #4b5563;
+  flex-grow: 1;
+  margin-bottom: 22px;
+}
+.case-card .case-link {
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--bc-orange);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.case-card .case-link:hover { color: #d65a00; }
+.case-card .case-link svg { width: 14px; height: 14px; transition: transform .2s var(--ease); }
+.case-card .case-link:hover svg { transform: translateX(3px); }
+
+/* ----------------------------------------------------------------
+   Pricing
+   ---------------------------------------------------------------- */
+.pricing-card {
+  background: var(--bc-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  border: 1px solid var(--bc-rule);
+}
+.pricing-header {
+  background: var(--bc-navy);
+  color: var(--bc-white);
+  padding: 36px 40px;
+  position: relative;
+  overflow: hidden;
+}
+.pricing-header::before {
+  content: "";
+  position: absolute;
+  top: 0; right: 0;
+  width: 280px;
+  height: 100%;
+  background: radial-gradient(closest-side, rgba(40, 226, 137, 0.16), transparent);
+  pointer-events: none;
+}
+.pricing-header h3 {
+  color: var(--bc-white);
+  font-size: 1.55rem;
+  margin-bottom: 10px;
+  position: relative;
+}
+.pricing-header p {
+  color: rgba(255,255,255,0.78);
+  font-size: 0.98rem;
+  max-width: 640px;
+  position: relative;
+}
+.pricing-tag {
+  display: inline-block;
+  background: rgba(40, 226, 137, 0.18);
+  color: var(--bc-green);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  padding: 5px 12px;
+  border-radius: 100px;
+  margin-bottom: 14px;
+  text-transform: uppercase;
+}
+
+.includes-list {
+  list-style: none;
+  padding: 32px 40px;
+  border-bottom: 1px solid var(--bc-rule);
+}
+.includes-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 8px 0;
+  font-size: 0.98rem;
+  color: var(--bc-charcoal);
+}
+.includes-list li svg {
+  width: 18px;
+  height: 18px;
+  color: var(--bc-green);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+.includes-list li strong { color: var(--bc-navy); font-weight: 600; }
+
+.quote-table-wrap {
+  padding: 32px 40px;
+}
+.quote-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+}
+.quote-table th {
+  background: transparent;
+  color: var(--bc-navy);
+  padding: 12px 14px 14px;
+  text-align: left;
+  font-weight: 700;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-bottom: 2px solid var(--bc-navy);
+}
+.quote-table th:last-child, .quote-table td:last-child { text-align: right; }
+.quote-table td {
+  padding: 16px 14px;
+  border-bottom: 1px solid var(--bc-rule);
+  vertical-align: top;
+}
+.quote-table .item-name {
+  font-weight: 700;
+  color: var(--bc-navy);
+  display: block;
+  margin-bottom: 4px;
+  font-size: 0.92rem;
+}
+.quote-table .item-desc {
+  font-size: 0.85rem;
+  color: #6b7280;
+  line-height: 1.5;
+}
+.quote-table .totals-row td {
+  border-top: 2px solid var(--bc-navy);
+  border-bottom: none;
+  font-weight: 700;
+  font-size: 1.05rem;
+  padding-top: 22px;
+}
+.quote-table .totals-row .total-value {
+  color: var(--bc-energy-blue);
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+.pricing-foot {
+  padding: 24px 40px 36px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  background: #fafbfc;
+  border-top: 1px solid var(--bc-rule);
+}
+.pricing-foot .note {
+  font-size: 0.85rem;
+  color: #6b7280;
+  max-width: 460px;
+  line-height: 1.5;
+}
+
+/* ----------------------------------------------------------------
+   Next steps
+   ---------------------------------------------------------------- */
+#next-steps {
+  background:
+    radial-gradient(700px 400px at 0% 0%, rgba(40, 226, 137, 0.08), transparent 60%),
+    var(--bc-navy);
+  color: var(--bc-white);
+  text-align: left;
+}
+.next-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 44px;
+}
+.next-step {
+  padding: 32px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: var(--radius-md);
+  transition: background .2s var(--ease), border-color .2s var(--ease);
+}
+.next-step:hover {
+  background: rgba(255,255,255,0.07);
+  border-color: rgba(40, 226, 137, 0.4);
+}
+.next-step .step-num {
+  font-family: var(--font-heading);
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--bc-green);
+  letter-spacing: -0.03em;
+  line-height: 1;
+  margin-bottom: 16px;
+}
+.next-step h4 {
+  color: var(--bc-white);
+  font-size: 1.15rem;
+  margin-bottom: 10px;
+}
+.next-step p {
+  color: rgba(255,255,255,0.72);
+  font-size: 0.94rem;
+  line-height: 1.6;
+}
+.final-cta {
+  text-align: center;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+.final-cta p {
+  color: rgba(255,255,255,0.7);
+  margin-bottom: 16px;
+  font-size: 0.95rem;
+}
+
+/* ----------------------------------------------------------------
+   Footer
+   ---------------------------------------------------------------- */
+footer {
+  background: #061629;
+  color: rgba(255,255,255,0.55);
+  padding: 32px 0;
+  text-align: center;
+  font-size: 0.85rem;
+}
+footer p { margin-bottom: 4px; }
+
+/* ----------------------------------------------------------------
+   Responsive
+   ---------------------------------------------------------------- */
+@media (max-width: 980px) {
+  .split-grid { grid-template-columns: 1fr; }
+  .split-grid::before { display: none; }
+  .hub-header-row { grid-template-columns: 1fr; gap: 24px; }
+  .platform-explorer { grid-template-columns: 1fr; gap: 28px; }
+  .explorer-detail { position: static; min-height: 0; }
+  .ai-banner { flex-direction: column; text-align: center; gap: 16px; align-items: center; }
+  .case-grid { grid-template-columns: 1fr; }
+  .next-steps-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 700px) {
+  .psoblock { grid-template-columns: 1fr; gap: 16px; padding: 32px 0; }
+  .psoblock .num { font-size: 2.2rem; }
+  .explorer-grid { grid-template-columns: repeat(2, 1fr); }
+  .pricing-header, .includes-list, .quote-table-wrap, .pricing-foot { padding-left: 24px; padding-right: 24px; }
+  .quote-table, .quote-table tbody, .quote-table tr, .quote-table td { display: block; width: 100%; }
+  .quote-table thead { display: none; }
+  .quote-table tr { margin-bottom: 14px; border: 1px solid var(--bc-rule); padding: 12px; border-radius: var(--radius-sm); }
+  .quote-table td { border: none; padding: 5px 0; text-align: right; position: relative; padding-left: 90px; }
+  .quote-table td::before { content: attr(data-label); position: absolute; left: 0; top: 5px; font-weight: 700; font-size: 0.72rem; color: var(--bc-navy); text-transform: uppercase; letter-spacing: 0.04em; }
+  .quote-table .item-name, .quote-table .item-desc { text-align: right; }
+  .quote-table .totals-row td { padding-top: 14px; }
+  .hero-cta .btn { width: 100%; justify-content: center; }
+}
+
+/* Subtle reveal on scroll */
+@media (prefers-reduced-motion: no-preference) {
+  .reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity .8s var(--ease), transform .8s var(--ease);
+  }
+  .reveal.in-view {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+</head>
+<body>
+<main>
+
+<!-- ================================================
+     HERO
+     ================================================ -->
+<section id="hero">
+  <div class="container">
+    <div class="hero-logos">
+      <img src="https://images.squarespace-cdn.com/content/v1/68b1ba9a5d97ec4ca57b27a7/496fef7d-4b16-4cf6-9af5-0f07b99103d9/Mages+Group+Logo.png?format=1500w" alt="Mages Group" class="mages-logo">
+      <div class="divider"></div>
+      <img src="https://i.postimg.cc/ydbgqXFm/Big-Change-White.png" alt="BigChange">
+    </div>
+
+    <div class="hero-tagline">
+      <span class="dot"></span>
+      Proposal for Rowan &amp; the team
+    </div>
+
+    <h1>A robust, future-proof platform to secure <span class="highlight">Mages Group's operations.</span></h1>
+
+    <p class="hero-subhead">Heavy industry call-outs, multi-week workshop overhauls, multi-disciplinary crews (electrical, civils, fabrication), and hundreds of LOLER-rated assets—all on a self-hosted EMiR server holding it together on borrowed time. This proposal details retiring the server and tying the whole operation into one resilient cloud platform.</p>
+
+    <div class="hero-cta">
+      <a href="#solutions" class="btn btn-green">See how it solves Mages' five biggest problems <span class="arrow">→</span></a>
+      <a href="#pricing" class="btn btn-ghost">Jump to pricing</a>
+    </div>
+
+    <div class="video-frame">
+      <div class="ratio">
+        <iframe src="https://copilot.clari.com/guest/sharedCall/6a0c631cb379c02f8e1730f7?callId=639290cb-6e13-4664-a073-6808c1f2258d" allow="fullscreen" allowfullscreen></iframe>
+      </div>
+    </div>
+    <p class="video-caption">Recording of the proposal call — share with the MD and Ops Manager.</p>
+  </div>
+</section>
+
+<!-- ================================================
+     PAIN → SOLUTION → OUTCOME
+     ================================================ -->
+<section id="solutions">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">The five we'd solve first</div>
+      <h2>Pain by pain, here's exactly how BigChange handles it.</h2>
+      <p class="lede">Each of the problems Rowan and team raised, mapped to a specific BigChange capability and the operational outcome that follows. Not features. Outcomes.</p>
+    </div>
+
+    <div class="pso-list">
+
+      <!-- BLOCK 1 — refocused: dying server + a system that doesn't talk to itself -->
+      <div class="psoblock">
+        <div class="num">01</div>
+        <div class="psoblock-body">
+          <h3>A dying server — and a system that doesn't talk to itself.</h3>
+          <p>Since the VMware and Broadcom changes, the server EMiR is self-hosted on is no longer supported — forcing the decision Rowan flagged: rebuild the internal infrastructure, or move to the cloud. And even when it's running, the data is fragmented. The same pump sits in the equipment register and the calibration register with serial-number fields that don't even match — 16 digits in one, 12 in the other. In Rowan's words, the system doesn't talk to itself.</p>
+          <p>BigChange is one cloud platform where every department works from the same data — so there's no server to maintain and no infrastructure to rebuild. One record per customer, asset and job, with a quote flowing through to a job and on to the invoice in a single connected thread, instead of the same details being re-keyed from one module into another.</p>
+          <div class="outcome">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            One resilient, connected system. No server to keep alive, no double entry.
+          </div>
+        </div>
+      </div>
+
+      <!-- BLOCK 2 -->
+      <div class="psoblock">
+        <div class="num">02</div>
+        <div class="psoblock-body">
+          <h3>A breakdown, an extraction, a workshop overhaul, a reinstall — one connected job.</h3>
+          <p>Take the kind of job Rowan described as bread-and-butter: a leisure centre rings in with a noisy pump. It leads to an on-site strip-down, a workshop diagnosis, and a reinstall — work that currently sits across several disconnected stages. And because it's reactive, you need to dispatch immediately, without waiting to build a quote.</p>
+          <p>In BigChange you dispatch the breakdown instantly, and the engineer captures travel time, miles and parts on the fly. Their job flag then automatically spawns the rest of the chain: requesting lifting equipment, the site extraction, delivery back to the workshop, review and quote, the overhaul itself, and finally arranging the return and reinstall — all linked as a single job group with combined financials.</p>
+          <div class="outcome">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Instant emergency dispatch. One financial thread from first call to final invoice.
+          </div>
+        </div>
+      </div>
+
+      <!-- BLOCK 3 — LOLER, refocused on the 3am cage scenario -->
+      <div class="psoblock">
+        <div class="num">03</div>
+        <div class="psoblock-body">
+          <h3>Hundreds of LOLER items, none of them sneaking through expired.</h3>
+          <p>"Just one item in a set being out of LOLER can throw a whole job out the window." The real danger is the 3am breakdown: an engineer grabs lifting kit from the cage, the current system gives no warning that something's out of date, and human error does the rest — on life-critical lifting equipment.</p>
+          <p>BigChange holds the certification register, imported straight from your existing CSV, with custom expiry fields on every serialised sling, shackle and MEWP, and automated reports that flag everything coming due in the next 90 days — long before it's reached for in the cage.</p>
+          <div class="outcome">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Compliance driven by the system, not by memory.
+          </div>
+        </div>
+      </div>
+
+      <!-- BLOCK 4 -->
+      <div class="psoblock">
+        <div class="num">04</div>
+        <div class="psoblock-body">
+          <h3>Confined-space jobs that won't start without the right team.</h3>
+          <p>A three-person team is a non-negotiable. Today there's nothing in the system that prevents a two-person dispatch on a confined-space job.</p>
+          <p>In BigChange, jobs flagged confined-space pull a mandatory pre-dispatch workflow: a team-size warning fires for the planner, and the risk assessment has to be completed on the engineer's tablet before the job can be progressed — with the whole RA stored against the job.</p>
+          <div class="outcome">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Safety built into the workflow. Full audit trail every time.
+          </div>
+        </div>
+      </div>
+
+      <!-- BLOCK 5 + inline social proof -->
+      <div class="psoblock">
+        <div class="num">05</div>
+        <div class="psoblock-body">
+          <h3>The MD can stop walking up and downstairs.</h3>
+          <p>As Rowan put it, who wants to dig through spreadsheets "when you can get nice, shiny pie charts and big red buttons"? Today reporting is a manual trigger that produces a spreadsheet — which is exactly why the MD ends up walking up and down the stairs to chase departments for a job status.</p>
+          <p>BigChange Lightning (the AI layer) takes plain-English questions and returns live dashboards in seconds: "show me every job with an outstanding quote", "which engineer has the best first-time-fix on pump overhauls", "what's our LOLER expiry list for next month".</p>
+          <div class="outcome">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Visibility on demand. No more spreadsheet-by-request or chasing departments.
+          </div>
+
+          <div class="inline-quote">
+            <p class="quote-text">"BigChange continues to transform our business."</p>
+            <div class="quote-meta">
+              <span class="stat-pill">One person doing the work of two</span>
+              <span class="who"><strong>Iain Barral</strong>, MD — Strathclyde Vulcanising Services</span>
+            </div>
+            <p style="font-size: 0.88rem; color: #6b7280; margin-top: 12px; line-height: 1.55;">SVS serves quarrying, energy, waste and demolition — the same critical-plant industries Mages works in. Same reactive + workshop model. After switching off paper, back-office productivity doubled.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================================
+     PLATFORM FEATURES (INTERACTIVE GRID EXPLORER)
+     ================================================ -->
+<section id="platform-features">
+  <div class="container">
+
+    <div class="hub-header-row">
+      <div class="section-head">
+        <div class="eyebrow">The 5-in-1 Platform</div>
+        <h2>Everything you need, connected in perfect harmony.</h2>
+        <p class="lede">Replace disjointed software and failing servers with a single, future-proof platform that unites your back-office, mobile workforce, workshop, and customers. <strong>Click any capability to explore it.</strong></p>
+      </div>
+
+      <!-- Lightning AI Banner (side-by-side) -->
+      <div class="ai-banner">
+        <div class="ai-icon">
+          <span class="material-symbols-outlined">bolt</span>
+        </div>
+        <div>
+          <h3 style="color: white; font-size: 1.25rem; margin-bottom: 6px;">Powered by Lightning AI &amp; Just Ask</h3>
+          <p style="color: rgba(255,255,255,0.85); font-size: 0.92rem; line-height: 1.5;">
+            BigChange Lightning makes AI the operating layer, not a bolt-on. <strong>Just Ask</strong> turns plain-English questions into live dashboards instantly, while AI agents brief engineers before dispatch and turn their dictated notes into polished, client-ready reports.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="platform-explorer">
+      <div id="feature-display" class="explorer-detail">
+        <div id="feature-display-content">
+          <!-- Content injected via JS -->
+        </div>
+      </div>
+
+      <div id="feature-grid" class="explorer-grid">
+        <!-- Feature tiles injected via JS -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================
+     CASE STUDIES
+     ================================================ -->
+<section id="case-studies" class="section-bg-light">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Already running on BigChange</div>
+      <h2>Heavy industry. Workshop-led. Multi-discipline. Operations just like Mages.</h2>
+      <p class="lede">Three customer stories that mirror what Mages does — engineering operations combining field work, workshop overhauls, and complex equipment compliance.</p>
+    </div>
+
+    <div class="case-grid">
+      <!-- Crucial Engineering -->
+      <div class="case-card">
+        <div class="logo-wrap">
+          <img src="https://logo.clearbit.com/crucialengineering.co.uk" alt="Crucial Engineering" class="case-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+          <span class="logo-fallback">Crucial Engineering</span>
+        </div>
+        <div class="sector">Multi-discipline engineering · Bradford</div>
+        <div class="big-stat"><span class="accent">800%</span> growth since adopting BigChange.</div>
+        <p>Engineers in the field, in the workshop, and in production all running on one cloud platform. End-to-end automated workflows from initial enquiry to job completion, invoicing, and customer follow-up — virtually paper-free for over six years.</p>
+        <a href="https://www.bigchange.com/success-stories/crucial-engineering" target="_blank" rel="noopener" class="case-link">
+          Read the full story
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+
+      <!-- DW Forklift Services -->
+      <div class="case-card">
+        <div class="logo-wrap">
+          <img src="https://logo.clearbit.com/dwforklifts.com" alt="DW Forklift Services" class="case-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+          <span class="logo-fallback">DW Forklift Services</span>
+        </div>
+        <div class="sector">Heavy-duty forklifts &amp; port equipment</div>
+        <div class="big-stat">Up to <span class="accent">4 hours a day</span> of admin reclaimed.</div>
+        <p>Digitised service histories, technical documentation, and equipment certificates — exactly the type of compliance burden Mages carries with its LOLER register. Avoided the cost of hiring an additional administrator entirely.</p>
+        <a href="https://www.bigchange.com/us/success-stories/bigchange-raises-service-standards-for-dw-forklift" target="_blank" rel="noopener" class="case-link">
+          Read the full story
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+
+      <!-- Bence -->
+      <div class="case-card">
+        <div class="logo-wrap">
+          <img src="https://logo.clearbit.com/bence.co.uk" alt="Bence" class="case-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+          <span class="logo-fallback">Bence</span>
+        </div>
+        <div class="sector">Specialist vehicle engineering · Bristol</div>
+        <div class="big-stat"><span class="accent">Field + workshop</span> on tablets, fully paperless.</div>
+        <p>Field service engineers AND workshop engineers both running on rugged tablets — answering the exact question Rowan raised about workshop coverage. 24/7 visibility of work in progress, with dynamic re-scheduling that adds extra jobs to a day without disruption.</p>
+        <a href="https://www.bigchange.com/success-stories/bigchange-helps-bence-deliver-critical-care-mobile-engineering-services" target="_blank" rel="noopener" class="case-link">
+          Read the full story
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================
+     PRICING — figures preserved exactly
+     ================================================ -->
+<section id="pricing" class="section-bg-white">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">The commercial package</div>
+      <h2>Built for 17 in the back office, 40 in the field and workshop, on Sage 50.</h2>
+      <p class="lede">Indicative pricing — final commercials will be agreed alongside the formal quote as our conversations progress.</p>
+    </div>
+
+    <div class="pricing-card">
+      <div class="pricing-header">
+        <span class="pricing-tag">36-month service contract</span>
+        <h3>What's included</h3>
+        <p>Everything Mages needs to retire EMiR and run the field, workshop, and back office on one platform — including the Sage 50 link and the Elite onboarding package.</p>
+      </div>
+
+      <ul class="includes-list">
+        <li>
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><polyline stroke-linecap="round" stroke-linejoin="round" points="20 6 9 17 4 12"/></svg>
+          <span><strong>40 field &amp; workshop user licences</strong> with hard-wired vehicle tracking — JobWatch on engineers' existing Samsung devices.</span>
+        </li>
+        <li>
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><polyline stroke-linecap="round" stroke-linejoin="round" points="20 6 9 17 4 12"/></svg>
+          <span><strong>17 back-office web user licences</strong> with full CRM, scheduling, financial management and Lightning AI access.</span>
+        </li>
+        <li>
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><polyline stroke-linecap="round" stroke-linejoin="round" points="20 6 9 17 4 12"/></svg>
+          <span><strong>Sage 50 platinum integration</strong> — quotes, invoices and payments synced both ways, no manual re-keying.</span>
+        </li>
+        <li>
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><polyline stroke-linecap="round" stroke-linejoin="round" points="20 6 9 17 4 12"/></svg>
+          <span><strong>Elite onboarding package &amp; 24/7 UK-based support</strong> — dedicated implementation team and round-the-clock cover from RoadCrew in Leeds.</span>
+        </li>
+      </ul>
+
+      <div class="quote-table-wrap">
+        <table class="quote-table">
+          <thead>
+            <tr>
+              <th scope="col">Qty</th>
+              <th scope="col">Product description</th>
+              <th scope="col">Unit price</th>
+              <th scope="col">Monthly total</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Qty">17</td>
+              <td data-label="Product description">
+                <span class="item-name">BCA/JobWatchBU-Lightning</span>
+                <span class="item-desc">Lightning JobWatch Software — Back Office Web User</span>
+              </td>
+              <td data-label="Unit price">£79.95 / month</td>
+              <td data-label="Total">£1,359.15 / month</td>
+            </tr>
+            <tr>
+              <td data-label="Qty">40</td>
+              <td data-label="Product description">
+                <span class="item-name">BCA/JobWatchHT-Lightning</span>
+                <span class="item-desc">Lightning JobWatch Software with Hard-Wired Vehicle Tracking — Mobile App Licence</span>
+              </td>
+              <td data-label="Unit price">£79.95 / month</td>
+              <td data-label="Total">£3,198.00 / month</td>
+            </tr>
+            <tr>
+              <td data-label="Qty">1</td>
+              <td data-label="Product description">
+                <span class="item-name">BCA/SAGE50ADV</span>
+                <span class="item-desc">Sage 50 link — includes setup and support from BigChange</span>
+              </td>
+              <td data-label="Unit price">£125.00 / month</td>
+              <td data-label="Total">£125.00 / month</td>
+            </tr>
+            <tr>
+              <td data-label="Qty">1</td>
+              <td data-label="Product description">
+                <span class="item-name">BCA/CSer/Elite Package</span>
+                <span class="item-desc">New Customer — Customer Service Elite Package</span>
+              </td>
+              <td data-label="Unit price">£200.00 / month</td>
+              <td data-label="Total">£200.00 / month</td>
+            </tr>
+            <tr class="totals-row">
+              <td colspan="3" data-label="Subtotal" style="text-align: right;">Monthly subtotal (exc. VAT)</td>
+              <td data-label="Monthly total" class="total-value">£4,882.15</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="pricing-foot">
+        <p class="note">Indicative pricing at the time of enquiry — final commercials confirmed alongside the formal quote.</p>
+        <a href="https://landing.bigchange.com/XThbw5EQhjhy1qAHaF4" target="_blank" rel="noopener" class="btn btn-primary">
+          Open the formal quotation
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================
+     NEXT STEPS
+     ================================================ -->
+<section id="next-steps">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">From here</div>
+      <h2 style="color: var(--bc-white);">Three steps to secure Mages Group's operations.</h2>
+    </div>
+
+    <div class="next-steps-grid">
+      <div class="next-step">
+        <div class="step-num">01</div>
+        <h4>Share this with the MD and Ops Manager.</h4>
+        <p>The recording, the proposal, and the indicative quote are everything they need to weigh up the move. Send the link, get their questions back.</p>
+      </div>
+      <div class="next-step">
+        <div class="step-num">02</div>
+        <h4>In-person visit to Cheddar.</h4>
+        <p>Emilio and Roger would be more than happy to visit your offices in person to get a better feel of your operation and meet the rest of the team.</p>
+      </div>
+      <div class="next-step">
+        <div class="step-num">03</div>
+        <h4>Compare and evaluate.</h4>
+        <p>Weigh us up against your other options and feel free to contact us with any questions to ensure that you have a full, fair picture of what BigChange can do for Mages Group.</p>
+      </div>
+    </div>
+
+    <div class="final-cta">
+      <p>Need a faster route? Reach Emilio direct and we'll move on it.</p>
+      <a href="mailto:emilio.lavia@bigchange.com" class="btn btn-green">Email Emilio →</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>Built for Mages Group · W. Mages (Rewinds) Ltd, Cheddar Business Park.</p>
+    <p>&copy; 2026 BigChange · Part of Simpro Group.</p>
+  </div>
+</footer>
+
+</main>
+
+<!-- ============================================================
+     INTERACTIVE FEATURE EXPLORER (replaces radial hub)
+     ============================================================ -->
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const grid = document.getElementById('feature-grid');
+  const content = document.getElementById('feature-display-content');
+  if (!grid || !content) return;
+
+  const features = [
+    { name: 'Call Handling & CRM', icon: 'support_agent', desc: 'Every customer, site and contact in one place — log calls, see the full job history, and surface site notes like access codes the moment a job is raised.' },
+    { name: 'Sales & Pipeline', icon: 'trending_up', desc: 'Track leads and opportunities from first enquiry to won work, with a clear visual pipeline so nothing slips between the sales team and operations.' },
+    { name: 'Plan, Schedule & Dispatch', icon: 'event_available', desc: 'Drag-and-drop diary across your install and reactive teams, with alerts when a day physically cannot be done and instant dispatch for emergency call-outs.' },
+    { name: 'Customer Portal', icon: 'visibility', desc: 'Give customers a live window into job progress, reports and documents — fewer "where are you?" calls into the office.' },
+    { name: 'Jobs & Workflow', icon: 'list_alt', desc: 'Configurable, step-by-step workflows so reactive, workshop and project jobs each follow the right process, with follow-on jobs chained into a single group.' },
+    { name: 'Messaging & Sat Nav', icon: 'sms', desc: 'Keep the team connected with in-app messaging and turn-by-turn navigation built for commercial vehicles reaching site.' },
+    { name: 'Health & Safety', icon: 'health_and_safety', desc: 'Risk assessments, RAMS and confined-space checks built into the job and completed on the tablet before work can start — stored against every job.' },
+    { name: 'Alerting', icon: 'notifications_active', desc: 'Automated alerts for the things that matter: jobs going out of date, problem jobs, contract renewals and LOLER expiries coming due.' },
+    { name: 'Stock & Assets', icon: 'inventory', desc: 'Know where every moop, MEWP and lifting accessory is, which job it is on and what it is costing — with LOLER expiry dates and service schedules against each asset.' },
+    { name: 'Live Tracking', icon: 'pin_drop', desc: 'Real-time view of vehicles, engineers and plant on a live map, with accurate ETAs for customers and mileage costed automatically to each job.' },
+    { name: 'Fleet Management', icon: 'local_shipping', desc: 'Manage vehicles with driver-behaviour data, fuel usage and maintenance schedules — hardwired trackers or via the tablet, replacing your current Ram Assist setup.' },
+    { name: 'Invoicing & Finance', icon: 'request_quote', desc: 'Quote to invoice in one connected thread, synced both ways with your Sage 50 platinum integration so figures are never re-keyed.' },
+    { name: 'Timesheets & Expenses', icon: 'receipt_long', desc: 'Engineers log hours and expenses straight from the app — no paper timesheets, and labour costed accurately against the right job.' },
+    { name: 'Reporting & BI', icon: 'monitoring', desc: 'Live dashboards and custom reports — the "shiny pie charts" view of the whole operation, on demand, with Lightning answering questions in plain English.' }
+  ];
+
+  function render(f) {
+    content.style.opacity = 0;
+    setTimeout(() => {
+      content.innerHTML =
+        '<div class="detail-icon"><span class="material-symbols-outlined">' + f.icon + '</span></div>' +
+        '<h3>' + f.name + '</h3>' +
+        '<p>' + f.desc + '</p>';
+      content.style.opacity = 1;
+    }, 180);
+  }
+
+  features.forEach((f, i) => {
+    const tile = document.createElement('button');
+    tile.type = 'button';
+    tile.className = 'feature-tile' + (i === 0 ? ' active' : '');
+    tile.innerHTML =
+      '<span class="material-symbols-outlined">' + f.icon + '</span>' +
+      '<span class="tile-name">' + f.name + '</span>';
+    tile.addEventListener('click', () => {
+      grid.querySelectorAll('.feature-tile').forEach(t => t.classList.remove('active'));
+      tile.classList.add('active');
+      render(f);
+    });
+    grid.appendChild(tile);
+  });
+
+  // Initial state (no fade on first paint)
+  const first = features[0];
+  content.innerHTML =
+    '<div class="detail-icon"><span class="material-symbols-outlined">' + first.icon + '</span></div>' +
+    '<h3>' + first.name + '</h3>' +
+    '<p>' + first.desc + '</p>';
+});
+</script>
+
+<!-- Reveal animations -->
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const revealEls = document.querySelectorAll('.section-head, .psoblock, .case-card, .next-step, .pricing-card, .platform-explorer, .ai-banner');
+  revealEls.forEach(el => el.classList.add('reveal'));
+
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+    revealEls.forEach(el => observer.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('in-view'));
+  }
+});
+</script>
+
+</body>
+</html>
